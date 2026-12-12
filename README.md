@@ -160,11 +160,11 @@ python FaceRecognition.py
 
 ## 📸 Demo
 
-Add screenshots or a demonstration video here.
+
 
 ```
-images/demo1.png
-images/demo2.png
+https://lnkd.in/p/gb4QMRUT
+
 ```
 
 ---
